@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Devplovv is pre-launch interview prep for engineers. Stop guessing. Start shipping.">
+  <title>Devplovv — Stop guessing. Start shipping.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#0a0a0a;--paper:#f7f6f2;--mid:#e8e6e0;--muted:#9a9590;--accent:#c8f23a;--accent-dk:#a8d420;--rule:rgba(10,10,10,0.09);--paper-ui:rgba(247,246,242,0.92);--paper-dim:rgba(247,246,242,0.35)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Mono";font-weight:300;text-rendering:optimizeLegibility}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:0;box-shadow:0 0 0 2px var(--accent)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.page-shell{width:min(100% - 32px,1200px);margin:0 auto}.logo{display:inline-flex;align-items:center;gap:10px}.logo__mark{display:grid;place-items:center;width:32px;height:32px;background:var(--accent);color:var(--ink);border-radius:0;font-family:"Instrument Serif";font-size:24px;font-style:italic;line-height:1}.logo__wordmark{font-family:"Instrument Serif";font-size:18px;line-height:1}.button{display:inline-flex;align-items:center;justify-content:center;border:0.5px solid var(--ink);border-radius:2px;color:var(--ink);font-family:"DM Mono";font-size:11px;font-weight:500;letter-spacing:0.1em;line-height:1;text-transform:uppercase;transition:background 150ms ease,border-color 150ms ease}.button--ghost{min-width:34px;min-height:34px;padding:10px;background:transparent}.button--ghost::before{content:"+"}.button--ghost .button__text{display:none}.button--primary{padding:14px 28px;background:var(--accent);border-color:var(--accent)}.button:hover{background:var(--accent);border-color:var(--accent)}.button--primary:hover{background:var(--accent-dk);border-color:var(--accent-dk)}
+    /* ─── NAV ─── */
+     .nav{position:sticky;top:0;z-index:10;width:100%;background:var(--paper);border-bottom:0.5px solid var(--rule);transition:background 180ms ease}.nav--scrolled{background:var(--paper-ui);backdrop-filter:blur(12px)}.nav__inner{display:flex;align-items:center;justify-content:space-between;min-height:64px}
+    /* ─── HERO ─── */
+     .hero{position:relative;display:flex;min-height:100svh;overflow:hidden}.hero__inner{position:relative;display:flex;flex-direction:column;justify-content:center;padding:76px 0 86px}.hero__content{position:relative;z-index:1;max-width:760px}.hero__headline{margin:0;font-family:"Instrument Serif";font-size:clamp(44px,16vw,80px);font-style:italic;font-weight:400;letter-spacing:-0.04em;line-height:1}.hero__copy{max-width:420px;margin:24px 0 0;color:var(--muted);font-size:14px;line-height:1.8}.hero__actions{margin-top:34px}.hero__url{margin:18px 0 0;color:var(--muted);font-size:10px;letter-spacing:0.2em;text-transform:lowercase}.hero__glyph{display:none}.hero__note{position:absolute;right:0;bottom:28px;left:0;padding-top:18px;border-top:0.5px solid var(--rule);color:var(--muted);font-size:11px;text-align:right}@media(prefers-reduced-motion:no-preference){.hero__headline,.hero__copy,.hero__actions{opacity:0;animation:rise-in 600ms ease-out forwards;will-change:opacity,transform}.hero__headline{animation-delay:100ms}.hero__copy{animation-delay:200ms}.hero__actions{animation-delay:350ms}@keyframes rise-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    }
+    /* ─── PRODUCT ─── */
+     .product{border-top:0.5px solid var(--rule)}.product__grid{display:grid;padding:0}.product__item{padding:34px 0;border-bottom:0.5px solid var(--rule)}.product__label,.section-label{margin:0;color:var(--muted);font-size:10px;font-weight:400;letter-spacing:0.15em;line-height:1;text-transform:uppercase}.product__title{margin:18px 0 0;font-family:"Instrument Serif";font-size:26px;font-weight:400;line-height:1.1}.product__copy{max-width:260px;margin:14px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+    /* ─── MANIFESTO ─── */
+     .manifesto{background:var(--ink);color:var(--paper);text-align:center}.manifesto__inner{padding:96px 0}.manifesto__quote{max-width:700px;margin:0 auto;font-family:"Instrument Serif";font-size:clamp(28px,5vw,56px);font-style:italic;font-weight:400;letter-spacing:-0.03em;line-height:1.05}.manifesto__period{color:var(--accent)}.manifesto__line{margin:26px 0 0;color:var(--paper-dim);font-size:11px;line-height:1.7}
+    /* ─── TOPICS ─── */
+     .topics__inner{padding:72px 0}.topics__grid{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}.topics__pill{padding:6px 14px;background:var(--paper);border:0.5px solid var(--rule);border-radius:2px;color:var(--ink);font-size:11px;line-height:1.4;transition:background 150ms ease,border-color 150ms ease}.topics__pill:hover{background:var(--accent);border-color:var(--accent)}
+    /* ─── WAITLIST ─── */
+     .waitlist{border-top:0.5px solid var(--rule);text-align:center}.waitlist__inner{max-width:560px;padding:84px 0 94px}.waitlist__title{margin:0;font-family:"Instrument Serif";font-size:44px;font-style:italic;font-weight:400;letter-spacing:-0.03em;line-height:1}.waitlist__copy{margin:20px 0 0;color:var(--muted);font-size:13px;line-height:1.7}.waitlist__form{display:flex;flex-direction:column;gap:8px;margin-top:30px}.waitlist__input{flex:1;min-width:0;padding:12px 16px;background:var(--paper);border:0.5px solid var(--rule);border-radius:2px;color:var(--ink);font-size:13px;line-height:1.3}.waitlist__input::placeholder{color:var(--muted)}.waitlist__button{padding:12px 24px;background:var(--accent);border:0.5px solid var(--accent);border-radius:2px;color:var(--ink);font-size:11px;font-weight:500;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;transition:background 150ms ease,border-color 150ms ease}.waitlist__button:hover{background:var(--accent-dk);border-color:var(--accent-dk)}.waitlist__success{margin:30px 0 0;color:var(--accent);font-size:13px;line-height:1.7}
+    /* ─── FOOTER ─── */
+     .footer{border-top:0.5px solid var(--rule)}.footer__inner{padding:20px 0 18px}.footer__top{display:flex;align-items:center;justify-content:space-between;gap:18px}.footer .logo__mark{width:22px;height:22px;font-size:17px}.footer__url{margin:0;color:var(--muted);font-size:10px;letter-spacing:0.12em}.footer__meta{margin:16px 0 0;color:var(--muted);font-size:9px;letter-spacing:0.15em;line-height:1.6}@media(min-width:768px){.page-shell{width:min(100% - 56px,1200px)}.button--ghost{padding:11px 16px}.button--ghost::before{content:none}.button--ghost .button__text{display:inline}.hero__inner{padding:96px 0 108px}.hero__headline{font-size:clamp(72px,9vw,80px)}.hero__glyph{position:absolute;right:2vw;top:50%;display:block;color:var(--mid);font-family:"Instrument Serif";font-size:clamp(190px,24vw,260px);font-style:italic;line-height:1;transform:translateY(-52%);pointer-events:none;user-select:none}.product__grid{grid-template-columns:repeat(3,1fr)}.product__item{min-height:218px;padding:40px 34px;border-bottom:0}.product__item+.product__item{border-left:0.5px solid var(--rule)}.waitlist__form{flex-direction:row}}
+    @media(min-width:1024px){.hero__glyph{right:0}.manifesto__inner{padding:118px 0}.topics__inner{padding:86px 0}}
+  </style>
+</head>
+<body>
+  <header class="nav" data-nav>
+    <nav class="nav__inner page-shell" aria-label="Primary navigation">
+      <a class="logo" href="#top" aria-label="Devplovv home">
+        <span class="logo__mark" aria-hidden="true">D</span>
+        <span class="logo__wordmark">Devplovv</span>
+      </a>
+      <a class="button button--ghost" href="#waitlist" aria-label="Get early access">
+        <span class="button__text">Get early access</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Devplovv pre-launch introduction">
+      <div class="hero__inner page-shell">
+        <div class="hero__content">
+          <h1 class="hero__headline">Land your next<br>DevOps role.</h1>
+          <p class="hero__copy">Ebooks, real interview Q&amp;A, and quizzes — curated for engineers who ship.</p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#waitlist">Join the waitlist</a>
+            <p class="hero__url">devplovv.shop</p>
+          </div>
+        </div>
+        <span class="hero__glyph" aria-hidden="true">D</span>
+        <p class="hero__note">// early access opening soon</p>
+      </div>
+    </section>
+
+    <section class="product" aria-label="What Devplovv offers">
+      <div class="product__grid page-shell">
+        <article class="product__item">
+          <p class="product__label">Ebooks</p>
+          <h2 class="product__title">Deep guides.</h2>
+          <p class="product__copy">Structured prep for every topic area.</p>
+        </article>
+        <article class="product__item">
+          <p class="product__label">Q&amp;A</p>
+          <h2 class="product__title">Real questions.</h2>
+          <p class="product__copy">Answers from engineers, not textbooks.</p>
+        </article>
+        <article class="product__item">
+          <p class="product__label">Quizzes</p>
+          <h2 class="product__title">Test yourself.</h2>
+          <p class="product__copy">Spaced repetition built for retention.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="manifesto" aria-label="Devplovv manifesto">
+      <div class="manifesto__inner page-shell">
+        <blockquote class="manifesto__quote">Most engineers don't fail interviews<br>because they can't code.<br>They fail because they didn't prepare<span class="manifesto__period">.</span></blockquote>
+        <p class="manifesto__line">Devplovv exists to fix that.</p>
+      </div>
+    </section>
+
+    <section class="topics" aria-label="Technical interview coverage">
+      <div class="topics__inner page-shell">
+        <p class="section-label">Coverage</p>
+        <div class="topics__grid" aria-label="Covered topics">
+          <span class="topics__pill">Kubernetes</span>
+          <span class="topics__pill">Docker</span>
+          <span class="topics__pill">CI/CD</span>
+          <span class="topics__pill">GitHub Actions</span>
+          <span class="topics__pill">Terraform</span>
+          <span class="topics__pill">AWS</span>
+          <span class="topics__pill">Linux</span>
+          <span class="topics__pill">Networking</span>
+          <span class="topics__pill">System Design</span>
+          <span class="topics__pill">Git</span>
+          <span class="topics__pill">Jenkins</span>
+          <span class="topics__pill">Ansible</span>
+          <span class="topics__pill">Python</span>
+          <span class="topics__pill">Go</span>
+          <span class="topics__pill">Node.js</span>
+          <span class="topics__pill">REST APIs</span>
+          <span class="topics__pill">Microservices</span>
+          <span class="topics__pill">SRE</span>
+          <span class="topics__pill">Observability</span>
+          <span class="topics__pill">Security</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist" aria-label="Join the Devplovv waitlist">
+      <div class="waitlist__inner page-shell">
+        <h2 class="waitlist__title">Be first in.</h2>
+        <p class="waitlist__copy">Drop your email. We'll reach out before launch.</p>
+        <form class="waitlist__form" data-waitlist-form>
+          <label class="sr-only" for="email">Email address</label>
+          <input class="waitlist__input" id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required>
+          <button class="waitlist__button" type="submit">Notify me</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner page-shell">
+      <div class="footer__top">
+        <a class="logo" href="#top" aria-label="Devplovv home">
+          <span class="logo__mark" aria-hidden="true">D</span>
+          <span class="logo__wordmark">Devplovv</span>
+        </a>
+        <p class="footer__url">devplovv.shop</p>
+      </div>
+      <p class="footer__meta">Early stage · not yet launched · © 2025 Devplovv</p>
+    </div>
+  </footer>
+
+  <script>
+    const nav = document.querySelector('[data-nav]');
+    const form = document.querySelector('[data-waitlist-form]');
+
+    const syncNav = () => {
+      nav.classList.toggle('nav--scrolled', window.scrollY > 80);
+    };
+
+    syncNav();
+    window.addEventListener('scroll', syncNav, { passive: true });
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const success = document.createElement('p');
+      success.className = 'waitlist__success';
+      success.textContent = "// you're on the list.";
+      form.replaceWith(success);
+    });
+  </script>
+</body>
+</html>
